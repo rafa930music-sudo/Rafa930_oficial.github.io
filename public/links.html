@@ -36,6 +36,9 @@
       --cyan: #a855f7;
       --text: #ffffff;
       --muted: #a1a1b5;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
     }
 
     * {
@@ -112,7 +115,7 @@
       overflow: hidden;
       opacity: 1;
       transform: scale(1);
-      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
     }
 
     #splash.is-exiting {
@@ -247,17 +250,6 @@
       filter: drop-shadow(0 0 16px rgba(168, 85, 247, 0.4));
     }
 
-    .sig-stroke-1 { stroke-dasharray: 380; stroke-dashoffset: 0; animation: sigDraw 1.4s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
-    .sig-stroke-2 { stroke-dasharray: 420; stroke-dashoffset: 0; animation: sigDraw 1.5s cubic-bezier(0.25, 1, 0.5, 1) 0.15s forwards; }
-    .sig-stroke-3 { stroke-dasharray: 450; stroke-dashoffset: 0; animation: sigDraw 1.6s cubic-bezier(0.25, 1, 0.5, 1) 0.3s forwards; }
-    .sig-stroke-4 { stroke-dasharray: 320; stroke-dashoffset: 0; animation: sigDraw 1.4s cubic-bezier(0.25, 1, 0.5, 1) 0.5s forwards; }
-
-    @keyframes sigDraw {
-      0% { stroke-dashoffset: 450; opacity: 0.15; }
-      30% { opacity: 1; }
-      100% { stroke-dashoffset: 0; opacity: 1; }
-    }
-
     .sig-caption {
       margin-top: 0.85rem;
       text-align: center;
@@ -362,12 +354,27 @@
       justify-content: center;
       cursor: pointer;
       backdrop-filter: blur(12px);
-      transition: all 0.2s ease;
+      -webkit-backdrop-filter: blur(12px);
+      transition: border-color 180ms var(--ease-out), color 180ms var(--ease-out), background-color 180ms var(--ease-out), transform 140ms var(--ease-out);
     }
 
-    .share-btn:hover {
+    .share-btn:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
       border-color: var(--cyan);
       color: var(--text);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .share-btn:hover {
+        border-color: var(--cyan);
+        color: var(--text);
+      }
+    }
+
+    .share-btn:active {
+      transform: scale(0.94);
+      transition-duration: 100ms;
     }
 
     .content {
@@ -388,6 +395,7 @@
       background: linear-gradient(135deg, var(--lila), var(--cyan), var(--rosa));
       box-shadow: 0 0 30px rgba(168, 85, 247, 0.26);
       margin-bottom: 0.75rem;
+      transition: box-shadow 220ms var(--ease-out), border-color 220ms var(--ease-out);
     }
 
     .avatar img {
@@ -424,9 +432,11 @@
       font-size: clamp(1.85rem, 6vw, 2.25rem);
       letter-spacing: -0.02em;
       line-height: 1;
+      text-wrap: balance;
       display: inline-flex;
       align-items: baseline;
       gap: 0.4rem;
+      transition: color 220ms var(--ease-out), text-shadow 220ms var(--ease-out);
     }
 
     .tagline {
@@ -434,6 +444,7 @@
       font-size: 0.74rem;
       color: var(--muted);
       margin-top: 0.35rem;
+      text-wrap: pretty;
     }
 
     /* Tarjeta de Vídeo Destacado DE VUELTA */
@@ -443,9 +454,10 @@
       border-radius: 16px;
       background: var(--card);
       border: 1px solid rgba(168, 85, 247, 0.45);
-      box-shadow: 0 0 28px rgba(168, 85, 247, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 28px rgba(168, 85, 247, 0.16);
       overflow: hidden;
       backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
     }
 
     .video-stage {
@@ -457,17 +469,24 @@
       overflow: hidden;
     }
 
+    .video-stage:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: -2px;
+    }
+
     .video-stage img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       opacity: 0.88;
-      transition: transform 0.45s ease;
+      transition: transform 280ms var(--ease-out);
       display: block;
     }
 
-    .video-stage:hover img {
-      transform: scale(1.04);
+    @media (hover: hover) and (pointer: fine) {
+      .video-stage:hover img {
+        transform: scale(1.035);
+      }
     }
 
     .video-overlay {
@@ -505,11 +524,17 @@
       align-items: center;
       justify-content: center;
       box-shadow: 0 0 26px rgba(236, 72, 153, 0.75);
-      transition: transform 0.22s ease;
+      transition: transform 200ms var(--ease-out);
     }
 
-    .video-stage:hover .play-circle {
-      transform: scale(1.1);
+    @media (hover: hover) and (pointer: fine) {
+      .video-stage:hover .play-circle {
+        transform: scale(1.08);
+      }
+    }
+
+    .video-stage:active .play-circle {
+      transform: scale(0.95);
     }
 
     .video-stage iframe {
@@ -537,6 +562,7 @@
     .video-info-sub {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.66rem;
+      font-variant-numeric: tabular-nums;
       color: var(--cyan);
     }
 
@@ -552,6 +578,25 @@
       align-items: center;
       gap: 0.3rem;
       white-space: nowrap;
+      transition: transform 150ms var(--ease-out), filter 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .yt-open-btn:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .yt-open-btn:hover {
+        filter: brightness(1.08);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 16px rgba(236, 72, 153, 0.35);
+      }
+    }
+
+    .yt-open-btn:active {
+      transform: scale(0.96);
+      transition-duration: 100ms;
     }
 
     /* Botones cortos y elegantes */
@@ -576,24 +621,34 @@
       align-items: center;
       justify-content: space-between;
       backdrop-filter: blur(14px);
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+      -webkit-backdrop-filter: blur(14px);
+      transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out), box-shadow 200ms var(--ease-out), background-color 180ms var(--ease-out);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 16px rgba(0, 0, 0, 0.35);
     }
 
-    .btn:hover {
+    .btn:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
       border-color: var(--cyan);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 22px rgba(168, 85, 247, 0.16);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn:hover {
+        border-color: var(--cyan);
+        transform: translateY(-2px);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 22px rgba(168, 85, 247, 0.16);
+      }
     }
 
     .btn:active {
-      transform: scale(0.98);
+      transform: scale(0.975);
+      transition-duration: 100ms;
     }
 
     .btn.primary {
       background: linear-gradient(135deg, var(--lila) 0%, var(--rosa) 52%, var(--rojo) 100%);
       border: none;
-      box-shadow: 0 6px 22px rgba(236, 72, 153, 0.38);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 6px 22px rgba(236, 72, 153, 0.38);
     }
 
     .btn-left {
@@ -640,6 +695,7 @@
     .btn-sub {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
+      font-variant-numeric: tabular-nums;
       color: var(--muted);
     }
 
@@ -650,34 +706,128 @@
     .btn-arrow {
       font-size: 0.9rem;
       color: var(--muted);
-      transition: transform 0.2s ease, color 0.2s ease;
+      transition: transform 180ms var(--ease-out), color 180ms var(--ease-out);
     }
 
     .btn.primary .btn-arrow {
       color: #fff;
     }
 
-    .btn:hover .btn-arrow {
+    .btn:focus-visible .btn-arrow {
       transform: translate(2px, -2px);
       color: var(--cyan);
     }
 
-    .btn.primary:hover .btn-arrow {
-      color: #fff;
+    @media (hover: hover) and (pointer: fine) {
+      .btn:hover .btn-arrow {
+        transform: translate(2px, -2px);
+        color: var(--cyan);
+      }
+
+      .btn.primary:hover .btn-arrow {
+        color: #fff;
+      }
     }
 
     .footer {
+      width: 100%;
+      margin-top: 1.5rem;
+      padding: 1.25rem 0 0.75rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
-      color: rgba(161, 161, 181, 0.55);
-      padding-top: 0.65rem;
+      color: var(--muted);
+    }
+
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-social-link {
+      color: var(--muted);
+      opacity: 0.78;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.35rem;
+      border-radius: 8px;
+      transition: opacity 180ms var(--ease-out), color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .footer-social-link:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+      opacity: 1;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .footer-social-link:hover {
+        opacity: 1;
+        transform: translateY(-2px);
+      }
+
+      .footer-social-link.is-spotify:hover {
+        color: #1DB954;
+      }
+
+      .footer-social-link.is-youtube:hover {
+        color: #FF0000;
+      }
+    }
+
+    .footer-social-link:active {
+      transform: scale(0.93);
+    }
+
+    .footer-social-link.is-spotify:focus-visible {
+      color: #1DB954;
+    }
+
+    .footer-social-link.is-youtube:focus-visible {
+      color: #FF0000;
+    }
+
+    .footer-copy {
+      color: #ffffff;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .footer-legal-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 0.65rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .footer-legal-link:focus-visible {
+      color: var(--lila);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .footer-legal-link:hover {
+        color: var(--lila);
+      }
     }
 
     #toast {
       position: fixed;
-      bottom: 20px;
+      bottom: max(20px, env(safe-area-inset-bottom));
       left: 50%;
-      transform: translateX(-50%) translateY(15px);
+      transform: translate3d(-50%, 10px, 0) scale(0.96);
       background: #111118;
       border: 1px solid var(--cyan);
       color: #fff;
@@ -685,15 +835,16 @@
       font-size: 0.74rem;
       padding: 0.5rem 1rem;
       border-radius: 10px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
       opacity: 0;
       pointer-events: none;
-      transition: all 0.25s ease;
+      transition: opacity 200ms var(--ease-out), transform 220ms var(--ease-out);
       z-index: 130;
     }
 
     #toast.show {
       opacity: 1;
-      transform: translateX(-50%) translateY(0);
+      transform: translate3d(-50%, 0, 0) scale(1);
     }
 
     /* Scrollbar nativa discreta y elegante */
@@ -709,7 +860,7 @@
       background: #1c1c28;
       border-radius: 9999px;
       border: 2px solid #050507;
-      transition: all 0.2s ease-in-out;
+      transition: background-color 180ms var(--ease-out);
     }
     ::-webkit-scrollbar-thumb:hover {
       background: var(--cyan);
@@ -718,6 +869,45 @@
     * {
       scrollbar-width: thin;
       scrollbar-color: #1c1c28 #050507;
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .code-pill,
+      .share-btn,
+      .video-card,
+      .btn {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        background-color: #0e0e16 !important;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .splash-wordmark,
+      .sig-emblem-ring-outer,
+      .ambient {
+        animation: none !important;
+      }
+
+      #splash,
+      .share-btn,
+      .avatar,
+      .brand,
+      .video-stage img,
+      .play-circle,
+      .yt-open-btn,
+      .btn,
+      .btn-arrow,
+      .footer-social-link,
+      .footer-legal-link,
+      #toast {
+        transition-duration: 0.01ms !important;
+        transform: none !important;
+      }
+
+      #toast.show {
+        transform: translate3d(-50%, 0, 0) !important;
+      }
     }
   </style>
 </head>
@@ -784,17 +974,19 @@
       </h1>
       <p class="tagline">Música · Fotos · Web</p>
 
-      <!-- Vídeo Destacado DE VUELTA (https://youtu.be/RVuiWbT_mNk) -->
+      <!-- Vídeo Destacado DE VUELTA (https://youtu.be/nOVpU_fKwkc) -->
       <div class="video-card">
-        <div class="video-stage" id="videoStage" title="Reproducir De Vuelta">
+        <div class="video-stage" id="videoStage" role="button" tabindex="0" aria-label="Reproducir De Vuelta en YouTube" title="Reproducir De Vuelta">
           <img
-            src="https://i.ytimg.com/vi/RVuiWbT_mNk/hqdefault.jpg"
+            src="https://img.youtube.com/vi/nOVpU_fKwkc/maxresdefault.jpg"
             alt="RAFA 930 - De Vuelta"
+            referrerpolicy="no-referrer"
+            data-fallback-src="./assets/de-vuelta.jpg"
           />
           <div class="video-overlay">
             <span class="video-badge">● NUEVO TEMA · DE VUELTA</span>
             <div class="play-circle">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
             </div>
           </div>
         </div>
@@ -803,7 +995,7 @@
             <div class="video-info-title">De Vuelta</div>
             <div class="video-info-sub">RAFA 930 · 2026</div>
           </div>
-          <a class="yt-open-btn" href="https://youtu.be/RVuiWbT_mNk" target="_blank" rel="noopener noreferrer">
+          <a class="yt-open-btn" href="https://youtu.be/nOVpU_fKwkc" target="_blank" rel="noopener noreferrer">
             <span>YouTube</span>
             <span>↗</span>
           </a>
@@ -837,7 +1029,7 @@
           </div>
         </a>
 
-        <a class="btn" href="https://youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer">
+        <a class="btn" href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer">
           <div class="btn-left">
             <div class="btn-icon-box" style="color: #FF0000;">
               <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -937,24 +1129,29 @@
       </nav>
     </div>
 
-    <footer class="footer mt-8 text-center border-t border-[#22222e] pt-6 pb-4">
-      <div class="flex justify-center gap-4 mb-4">
-        <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="opacity-70 hover:opacity-100 hover:text-[#1DB954] text-[#a1a1b5] transition-colors" title="Spotify">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
+    <footer class="footer">
+      <div class="footer-socials">
+        <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="footer-social-link is-spotify" title="Spotify" aria-label="Spotify">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
         </a>
-        <a href="https://youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="opacity-70 hover:opacity-100 hover:text-[#FF0000] text-[#a1a1b5] transition-colors" title="YouTube">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        <a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="footer-social-link is-youtube" title="YouTube" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
         </a>
       </div>
-      <p class="text-[#ffffff] font-mono text-[10px] uppercase tracking-wide">
+      <p class="footer-copy">
         © 2026 RAFA 930 · Rafael Moreno Román · Todos los derechos reservados
       </p>
+      <a href="./legal.html" class="footer-legal-link">Aviso Legal, Privacidad y Cookies</a>
     </footer>
   </main>
 
   <div id="toast">Enlace copiado</div>
 
   <script>
+    const prefersReducedMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     // 1. Splash screen idéntico a la web
     const splash = document.getElementById('splash');
     let dismissed = false;
@@ -964,20 +1161,54 @@
       splash.classList.add('is-exiting');
       setTimeout(() => {
         if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
-      }, 550);
+      }, prefersReducedMotion ? 50 : 440);
     }
     splash.addEventListener('click', closeSplash);
-    setTimeout(closeSplash, 1600);
+    setTimeout(closeSplash, prefersReducedMotion ? 450 : 1500);
 
-    // 2. Reproductor integrado del vídeo De Vuelta (RVuiWbT_mNk)
+    // 2. Reproductor integrado del vídeo De Vuelta (nOVpU_fKwkc, modo privacidad mejorada)
     const videoStage = document.getElementById('videoStage');
-    videoStage.addEventListener('click', () => {
-      videoStage.innerHTML = '<iframe src="https://www.youtube.com/embed/RVuiWbT_mNk?autoplay=1&rel=0" title="RAFA 930 - De Vuelta" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    const stageImg = videoStage ? videoStage.querySelector('img[data-fallback-src]') : null;
+    if (stageImg) {
+      const applyImgFallback = () => {
+        const fb = stageImg.getAttribute('data-fallback-src');
+        if (fb && stageImg.dataset.fallbackApplied !== '1') {
+          stageImg.dataset.fallbackApplied = '1';
+          stageImg.src = fb;
+        }
+      };
+      if (stageImg.complete && stageImg.naturalWidth === 0) applyImgFallback();
+      else stageImg.addEventListener('error', applyImgFallback, { once: true });
+    }
+    const loadLinksVideo = () => {
+      if (videoStage.querySelector('iframe')) return;
+      videoStage.removeAttribute('role');
+      videoStage.removeAttribute('tabindex');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/nOVpU_fKwkc?autoplay=1&rel=0';
+      iframe.title = 'RAFA 930 - De Vuelta';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allowFullscreen = true;
+      videoStage.replaceChildren(iframe);
+    };
+    videoStage.addEventListener('click', loadLinksVideo);
+    videoStage.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        loadLinksVideo();
+      }
     });
 
     // 3. Botón compartir
     const shareBtn = document.getElementById('shareBtn');
     const toast = document.getElementById('toast');
+    let toastTimer = 0;
+    const showToast = () => {
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+    };
     shareBtn.addEventListener('click', async () => {
       const url = window.location.href;
       if (navigator.share) {
@@ -987,22 +1218,28 @@
         } catch (e) {}
       }
       try {
-        await navigator.clipboard.writeText(url);
-        toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 2000);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(url);
+        } else {
+          const area = document.createElement('textarea');
+          area.value = url;
+          area.setAttribute('readonly', '');
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          document.execCommand('copy');
+          document.body.removeChild(area);
+        }
+        showToast();
       } catch (e) {}
     });
 
-    // 4. Fondo 3D Galaxia Cosmos 🌌✨ (Campo Estelar, Nebulosa y Estrellas Fugaces)
+    // 4. Fondo 3D Galaxia Cosmos (Campo Estelar, Nebulosa y Estrellas Fugaces)
     const canvas = document.getElementById('bg-canvas');
     const ctx = canvas.getContext('2d');
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
-
-    window.addEventListener('resize', () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    });
 
     const starPalette = ['#ffffff', '#e0f2fe', '#ede9fe', '#fef08a', '#fbcfe8'];
     const stars = Array.from({ length: 140 }, () => {
@@ -1023,10 +1260,9 @@
 
     const meteors = [];
     let meteorCooldown = 40;
-
     let tick = 0;
-    function animate() {
-      tick += 0.016;
+
+    function drawCosmosFrame(animateMeteors) {
       ctx.clearRect(0, 0, width, height);
 
       const maxDim = Math.max(width, height);
@@ -1036,7 +1272,7 @@
       // 1. Núcleo Galáctico y Nebulosa Cósmica
       ctx.save();
       ctx.translate(coreX, coreY);
-      ctx.rotate(-0.35 + Math.sin(tick * 0.06) * 0.03);
+      ctx.rotate(-0.35 + (animateMeteors ? Math.sin(tick * 0.06) * 0.03 : 0));
 
       const coreGrad = ctx.createRadialGradient(0, 0, 10, 0, 0, maxDim * 0.6);
       coreGrad.addColorStop(0, 'rgba(168, 85, 247, 0.22)');
@@ -1063,7 +1299,9 @@
         const s = stars[i];
         const px = s.x * width;
         const py = s.y * height;
-        const twinkle = 0.5 + 0.5 * Math.sin(tick * s.twinkleSpeed + s.twinklePhase);
+        const twinkle = animateMeteors
+          ? 0.5 + 0.5 * Math.sin(tick * s.twinkleSpeed + s.twinklePhase)
+          : 0.78;
         const alpha = s.baseAlpha * twinkle;
 
         ctx.save();
@@ -1087,6 +1325,8 @@
         }
         ctx.restore();
       }
+
+      if (!animateMeteors) return;
 
       // 3. Estrellas Fugaces (Meteors)
       meteorCooldown--;
@@ -1143,40 +1383,63 @@
         ctx.fill();
         ctx.restore();
       }
+    }
 
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+      if (prefersReducedMotion) {
+        drawCosmosFrame(false);
+      }
+    });
+
+    function animate() {
+      tick += 0.016;
+      drawCosmosFrame(true);
       requestAnimationFrame(animate);
     }
-    animate();
 
-    // Hover interaction for title and avatar in links.html
-    document.querySelectorAll('.links .btn').forEach(btn => {
-      const iconBox = btn.querySelector('.btn-icon-box');
-      const color = iconBox ? iconBox.style.color : '#a855f7';
-      const brand = document.querySelector('.brand');
-      const avatar = document.querySelector('.avatar');
+    if (prefersReducedMotion) {
+      drawCosmosFrame(false);
+    } else {
+      animate();
+    }
 
-      btn.addEventListener('mouseenter', () => {
-        if (color && brand) {
-          brand.style.color = color;
-          brand.style.textShadow = `0 0 24px ${color}`;
-        }
-        if (color && avatar) {
-          avatar.style.borderColor = color;
-          avatar.style.boxShadow = `0 0 32px ${color}80`;
-        }
+    // Hover interaction for title and avatar in links.html (fine pointers only)
+    const supportsHover =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    if (supportsHover) {
+      document.querySelectorAll('.links .btn').forEach(btn => {
+        const iconBox = btn.querySelector('.btn-icon-box');
+        const color = iconBox ? iconBox.style.color : '#a855f7';
+        const brand = document.querySelector('.brand');
+        const avatar = document.querySelector('.avatar');
+
+        btn.addEventListener('mouseenter', () => {
+          if (color && brand) {
+            brand.style.color = color;
+            brand.style.textShadow = `0 0 24px ${color}`;
+          }
+          if (color && avatar) {
+            avatar.style.borderColor = color;
+            avatar.style.boxShadow = `0 0 32px ${color}80`;
+          }
+        });
+
+        btn.addEventListener('mouseleave', () => {
+          if (brand) {
+            brand.style.color = '';
+            brand.style.textShadow = '';
+          }
+          if (avatar) {
+            avatar.style.borderColor = '';
+            avatar.style.boxShadow = '';
+          }
+        });
       });
-
-      btn.addEventListener('mouseleave', () => {
-        if (brand) {
-          brand.style.color = '';
-          brand.style.textShadow = '';
-        }
-        if (avatar) {
-          avatar.style.borderColor = '';
-          avatar.style.boxShadow = '';
-        }
-      });
-    });
+    }
   </script>
 </body>
 </html>

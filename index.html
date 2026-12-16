@@ -1,192 +1,240 @@
 <!DOCTYPE html>
-<html lang="es" class="is-splash-active">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="theme-color" content="#05070f" />
+    <meta name="theme-color" content="#080412" />
 
     <!-- SEO Técnico Principal -->
-    <title>RAFA 930 | Web Oficial — Música Urbana, Desarrollo Web &amp; Fotografía</title>
+    <title>RAFA 930 | Música Urbana, Desarrollo Web &amp; Fotografía</title>
     <meta
       name="description"
-      content="Web oficial de RAFA 930 (Rafael Moreno Román). Descubre su música urbana como De Vuelta, proyectos de desarrollo web y fotografía profesional."
+      content="Web oficial de RAFA 930 (Rafael Moreno Román). Música urbana como De Vuelta, desarrollo web y apps, y fotografía profesional desde Barcelona."
     />
     <meta name="author" content="RAFA 930 (Rafael Moreno Román)" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://rafa930.com/" />
     <link rel="icon" type="image/jpeg" href="./favicon.jpg" />
     <link rel="apple-touch-icon" href="./favicon.jpg" />
-    <link rel="manifest" href="./manifest.json" />
+    <link rel="manifest" href="./site.webmanifest" />
 
     <!-- Open Graph / Tarjetas Sociales -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:url" content="https://rafa930.com/" />
     <meta property="og:site_name" content="RAFA 930" />
-    <meta property="og:title" content="RAFA 930 | Web Oficial — Música Urbana, Desarrollo Web &amp; Fotografía" />
+    <meta property="og:title" content="RAFA 930 | Música Urbana, Desarrollo Web &amp; Fotografía" />
     <meta
       property="og:description"
-      content="Web oficial de RAFA 930 (Rafael Moreno Román). Descubre su música urbana como De Vuelta, proyectos de desarrollo web y fotografía profesional."
+      content="Web oficial de RAFA 930 (Rafael Moreno Román). Música urbana como De Vuelta, desarrollo web y apps, y fotografía profesional desde Barcelona."
     />
-    <meta property="og:image" content="https://rafa930.com/mi-foto.jpg" />
+    <meta property="og:image" content="https://rafa930.com/assets/og/og-1200x630.jpg" />
     <meta property="og:image:alt" content="Retrato oficial de RAFA 930 (Rafael Moreno Román)" />
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="RAFA 930 | Web Oficial — Música Urbana, Desarrollo Web &amp; Fotografía" />
+    <meta name="twitter:title" content="RAFA 930 | Música Urbana, Desarrollo Web &amp; Fotografía" />
     <meta
       name="twitter:description"
-      content="Web oficial de RAFA 930 (Rafael Moreno Román). Descubre su música urbana como De Vuelta, proyectos de desarrollo web y fotografía profesional."
+      content="Web oficial de RAFA 930 (Rafael Moreno Román). Música urbana como De Vuelta, desarrollo web y apps, y fotografía profesional desde Barcelona."
     />
-    <meta name="twitter:image" content="https://rafa930.com/mi-foto.jpg" />
+    <meta name="twitter:image" content="https://rafa930.com/assets/og/og-1200x630.jpg" />
 
     <!-- Schema.org Datos Estructurados (JSON-LD) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": ["Person", "MusicGroup"],
-        "name": "RAFA 930",
-        "alternateName": "Rafael Moreno Román",
-        "url": "https://rafa930.com",
-        "image": "https://rafa930.com/mi-foto.jpg",
-        "jobTitle": "Artista de Música Urbana, Desarrollador Web y Fotógrafo",
-        "sameAs": [
-          "https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng",
-          "https://www.youtube.com/@RAFA_930",
-          "https://www.instagram.com/rafa930_oficial"
-        ],
-        "subjectOf": {
-          "@type": "VideoObject",
-          "name": "De Vuelta — RAFA 930 (Videoclip Oficial)",
-          "description": "Videoclip oficial de De Vuelta por RAFA 930 (Rafael Moreno Román).",
-          "thumbnailUrl": "https://img.youtube.com/vi/nOVpU_fKwkc/maxresdefault.jpg",
-          "contentUrl": "https://youtu.be/nOVpU_fKwkc",
-          "embedUrl": "https://www.youtube.com/embed/nOVpU_fKwkc",
-          "uploadDate": "2026-01-01"
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://rafa930.com/#website",
+            "url": "https://rafa930.com/",
+            "name": "RAFA 930 — Web Oficial",
+            "inLanguage": ["es", "ca", "en"],
+            "publisher": { "@id": "https://rafa930.com/#artist" }
+          },
+          {
+            "@type": ["Person", "MusicGroup"],
+            "@id": "https://rafa930.com/#artist",
+            "name": "RAFA 930",
+            "alternateName": "Rafael Moreno Román",
+            "url": "https://rafa930.com/",
+            "image": "https://rafa930.com/assets/og/og-1200x630.jpg",
+            "jobTitle": "Artista de Música Urbana, Desarrollador Web y Fotógrafo",
+            "sameAs": [
+              "https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng",
+              "https://www.youtube.com/@rafa_930",
+              "https://www.instagram.com/rafa930_oficial",
+              "https://www.tiktok.com/@rafa930_oficial",
+              "https://music.apple.com/es/artist/rafa-930/1724193275"
+            ],
+            "subjectOf": {
+              "@type": "VideoObject",
+              "name": "De Vuelta — RAFA 930 (Videoclip Oficial)",
+              "description": "Videoclip oficial de De Vuelta por RAFA 930 (Rafael Moreno Román).",
+              "thumbnailUrl": "https://img.youtube.com/vi/nOVpU_fKwkc/maxresdefault.jpg",
+              "contentUrl": "https://youtu.be/nOVpU_fKwkc",
+              "embedUrl": "https://www.youtube.com/embed/nOVpU_fKwkc",
+              "uploadDate": "2026-01-01"
+            }
+          }
+        ]
       }
     </script>
 
-    <!-- Precarga prioritaria de imágenes clave durante el Splash Screen -->
-    <link rel="preload" as="image" href="logo-splash.png" fetchpriority="high" />
-    <link rel="preload" as="image" href="logo.png" />
-    <link rel="preload" as="image" href="mi-foto.jpg" />
-    <link rel="preload" as="image" href="https://img.youtube.com/vi/nOVpU_fKwkc/maxresdefault.jpg" referrerpolicy="no-referrer" />
-    <link rel="preload" as="image" href="https://img.youtube.com/vi/WaV1KeSN5_4/maxresdefault.jpg" referrerpolicy="no-referrer" />
-    <link rel="preload" as="image" href="https://img.youtube.com/vi/hlDWuv44yrc/maxresdefault.jpg" referrerpolicy="no-referrer" />
-    <link rel="preload" as="image" href="https://img.youtube.com/vi/9FYW3Fm87bE/maxresdefault.jpg" referrerpolicy="no-referrer" />
-    <link rel="preload" as="image" href="./assets/colab-incrife.webp" />
-    <link rel="preload" as="image" href="./assets/colab-ouxxox.webp" />
-    <link rel="preload" as="image" href="./assets/colab-elnobir.jpg" />
-    <link rel="preload" as="image" href="./assets/colab-therassam.webp" />
-    <link rel="preload" as="image" href="./assets/colab-amine.webp" />
-    <link rel="preload" as="image" href="./assets/colab-salma.webp" />
-    <link rel="preload" as="image" href="./assets/colab-toliyug.webp" />
-    <link rel="preload" as="image" href="./assets/colab-derasmenjivar.webp" />
+    <!-- Precarga exclusiva de identidad inmediata (sin alertas de precarga no utilizada) -->
+    <link rel="preload" as="image" href="./assets/aistudio/media_1796291353118_9bfd84a9_6dd86103.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="logo.png" fetchpriority="high" />
 
-    <!-- Tipografía condensada web y sans-serif limpia -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Oswald:wght@700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Hoja de estilos CSS3 pura -->
+    <!-- Hoja de estilos CSS3 pura (con fuentes autohospedadas vía @fontsource) -->
     <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body class="is-splash-active">
-    <!-- Filtro SVG Invisible para Textura Desgastada y Degradado de Iconos -->
-    <svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true">
-      <defs>
-        <linearGradient id="urban-brand-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#2563eb" />
-          <stop offset="100%" stop-color="#7c3aed" />
-        </linearGradient>
-      </defs>
-      <filter id="grunge-text" x="-5%" y="-5%" width="110%" height="110%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="3" result="noise" />
-        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="textured" />
-      </filter>
-    </svg>
-    <!-- Fondo Atmosférico Nocturno Global Fijo (Negro Granulado + Lluvia + Rayos Azules) -->
-    <div class="global-storm-base" aria-hidden="true"></div>
-    <canvas id="global-storm-canvas" aria-hidden="true"></canvas>
-    <div class="global-grain-layer" aria-hidden="true"></div>
 
-    <!-- Splash Screen Independiente (Explosión de Polvo y Partículas · 4.0s) -->
-    <div id="splash-screen" class="splash-screen" role="presentation" aria-label="Bienvenida RAFA 930">
-      <div class="splash-backdrop" aria-hidden="true"></div>
-      <div class="splash-energy-core" aria-hidden="true"></div>
-      <div class="splash-logo-wrap">
-        <div class="splash-logo-stage">
-          <img
-            src="logo-splash.png"
-            alt="RAFA 930"
-            class="splash-logo"
-            width="877"
-            height="285"
-            fetchpriority="high"
-            decoding="sync"
-          />
+    <!-- Progresiva sin FOUC: activa js-enabled y splash 100% de las veces en cada carga o refresco -->
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js-enabled');
+        root.classList.add('is-splash-active');
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Splash Screen Inmersivo (Escena Cinematográfica 3 s sin barra ni botón Saltar) -->
+    <div
+      id="splash-screen"
+      class="splash-screen"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Bienvenida RAFA 930"
+    >
+      <div class="splash-scene">
+        <div class="splash-backdrop" aria-hidden="true">
+          <div class="splash-vignette"></div>
+        </div>
+
+        <canvas id="splash-dust-canvas" class="splash-dust-canvas" aria-hidden="true"></canvas>
+
+        <div class="splash-rays" aria-hidden="true">
+          <div class="splash-ray splash-ray--1"></div>
+          <div class="splash-ray splash-ray--2"></div>
+          <div class="splash-ray splash-ray--3"></div>
+        </div>
+
+        <div class="splash-logo-wrap">
+          <div class="splash-logo-stage">
+            <img
+              src="./assets/aistudio/media_1796291353118_9bfd84a9_6dd86103.png"
+              alt=""
+              aria-hidden="true"
+              class="splash-logo-chroma splash-logo-chroma--red"
+              width="877"
+              height="285"
+              decoding="sync"
+            />
+            <img
+              src="./assets/aistudio/media_1796291353118_9bfd84a9_6dd86103.png"
+              alt=""
+              aria-hidden="true"
+              class="splash-logo-chroma splash-logo-chroma--cyan"
+              width="877"
+              height="285"
+              decoding="sync"
+            />
+            <img
+              src="./assets/aistudio/media_1796291353118_9bfd84a9_6dd86103.png"
+              alt="RAFA 930"
+              class="splash-logo"
+              width="877"
+              height="285"
+              fetchpriority="high"
+              decoding="sync"
+            />
+          </div>
+          <span id="splash-status" class="sr-only" aria-live="polite" data-i18n="splashLoadingStatus">
+            Cargando RAFA 930...
+          </span>
         </div>
       </div>
-      <canvas id="splash-dust-canvas" class="splash-dust-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <!-- Grano Cinematográfico SVG Inline (Sutil, sin afectar rendimiento) -->
+    <svg class="svg-noise-defs" aria-hidden="true">
+      <filter id="cinema-grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+    </svg>
+
+    <!-- Fondo Atmosférico Negro Profundo & Violeta Oscuro -->
+    <div class="ambient-backdrop" aria-hidden="true">
+      <div class="ambient-glow ambient-glow-primary"></div>
+      <div class="ambient-glow ambient-glow-secondary"></div>
+    </div>
+    <div class="cinema-grain-overlay" aria-hidden="true">
+      <svg width="100%" height="100%" preserveAspectRatio="none">
+        <rect width="100%" height="100%" filter="url(#cinema-grain)" />
+      </svg>
     </div>
 
     <a class="skip-link" href="#contenido-principal" data-i18n="skipLink">Saltar al contenido</a>
 
-    <!-- Top Plasma Line & Editorial Announcement Marquee -->
-    <div class="top-accent-line" aria-hidden="true"></div>
-    <div class="marquee-bar" role="region" aria-label="Novedades oficiales">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span data-i18n="marquee1">DE VUELTA · VIDEOCLIP OFICIAL 2026</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span data-i18n="marquee2">MÚSICA · DESARROLLO WEB & APPS · FOTOGRAFÍA</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span>RAFA930.COM · SITIO WEB OFICIAL</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span data-i18n="marquee3">BOOKING & PROYECTOS 2026 ABIERTOS</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span data-i18n="marquee1">DE VUELTA · VIDEOCLIP OFICIAL 2026</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span data-i18n="marquee2">MÚSICA · DESARROLLO WEB & APPS · FOTOGRAFÍA</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span>RAFA930.COM · SITIO WEB OFICIAL</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-          <span data-i18n="marquee3">BOOKING & PROYECTOS 2026 ABIERTOS</span>
-          <span class="marquee-sep" aria-hidden="true">•</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Sticky Light Editorial Header -->
+    <!-- Header Sticky Minimalista (Glassmorphism Ligero + Progreso de Lectura) -->
     <header class="site-header" role="banner">
       <div class="container header-inner">
         <a href="#inicio" class="brand" aria-label="RAFA 930 — Inicio">
-          <img src="logo.png" alt="Logotipo oficial de RAFA 930" class="brand-logo-img unified-logo-img" width="42" height="42" fetchpriority="high" />
+          <img src="logo.png" alt="Logotipo oficial de RAFA 930" class="brand-logo-img" width="42" height="42" fetchpriority="high" />
+          <span class="brand-wordmark">RAFA 930</span>
         </a>
 
         <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
+          <button
+            type="button"
+            id="nav-close-btn"
+            class="nav-close-btn"
+            aria-label="Cerrar menú de navegación"
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+
           <ul class="nav-list">
-            <li><a href="#inicio" class="nav-link urban-nav-typo is-active" data-i18n="navHome">Inicio</a></li>
-            <li><a href="#biografia" class="nav-link urban-nav-typo" data-i18n="navBio">Biografía</a></li>
-            <li><a href="#especialidades" class="nav-link urban-nav-typo" data-i18n="navSpecialties">Especialidades</a></li>
-            <li><a href="#discografia" class="nav-link urban-nav-typo" data-i18n="navDiscography">Música</a></li>
-            <li><a href="#galeria" class="nav-link urban-nav-typo" data-i18n="navGallery">Galería</a></li>
-            <li><a href="#contacto" class="nav-link urban-nav-typo" data-i18n="navContact">Contacto</a></li>
+            <li><a href="#inicio" class="nav-link is-active" data-i18n="navHome">Inicio</a></li>
+            <li><a href="#biografia" class="nav-link" data-i18n="navBio">Biografía</a></li>
+            <li><a href="#discografia" class="nav-link" data-i18n="navDiscography">Discografía</a></li>
+            <li><a href="#galeria" class="nav-link" data-i18n="navGallery">Galería</a></li>
+            <li><a href="#contacto" class="nav-link" data-i18n="navContact">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="header-actions">
           <div class="lang-switch" role="group" aria-label="Selector de idioma">
-            <button type="button" class="lang-btn urban-nav-typo is-active" data-lang="es" aria-pressed="true">ES</button>
-            <button type="button" class="lang-btn urban-nav-typo" data-lang="ca" aria-pressed="false">CA</button>
-            <button type="button" class="lang-btn urban-nav-typo" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true" aria-label="Español" title="Español">
+              <svg class="lang-flag-svg" viewBox="0 0 36 24" width="18" height="13" aria-hidden="true">
+                <rect width="36" height="24" fill="#c60b1e"/>
+                <rect y="6" width="36" height="12" fill="#ffc400"/>
+              </svg>
+              <span class="lang-code">ES</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="ca" aria-pressed="false" aria-label="Català" title="Català">
+              <svg class="lang-flag-svg" viewBox="0 0 36 24" width="18" height="13" aria-hidden="true">
+                <rect width="36" height="24" fill="#fcd116"/>
+                <rect y="2.6" width="36" height="2.6" fill="#da121a"/>
+                <rect y="7.8" width="36" height="2.6" fill="#da121a"/>
+                <rect y="13" width="36" height="2.6" fill="#da121a"/>
+                <rect y="18.2" width="36" height="2.6" fill="#da121a"/>
+              </svg>
+              <span class="lang-code">CA</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English" title="English">
+              <svg class="lang-flag-svg" viewBox="0 0 36 24" width="18" height="13" aria-hidden="true">
+                <rect width="36" height="24" fill="#012169"/>
+                <path d="M0 0l36 24M36 0L0 24" stroke="#fff" stroke-width="4"/>
+                <path d="M0 0l36 24M36 0L0 24" stroke="#C8102E" stroke-width="2"/>
+                <path d="M18 0v24M0 12h36" stroke="#fff" stroke-width="6"/>
+                <path d="M18 0v24M0 12h36" stroke="#C8102E" stroke-width="4"/>
+              </svg>
+              <span class="lang-code">EN</span>
+            </button>
           </div>
 
           <button
@@ -197,20 +245,11 @@
             aria-controls="primary-nav"
             aria-label="Abrir menú de navegación"
           >
-            <svg class="urban-svg-icon menu-icon-bars" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                class="urban-svg-fill"
-                fill-rule="evenodd"
-                d="M3.9 4.5h16.2a1.4 1.4 0 0 1 0 3H3.9a1.4 1.4 0 0 1 0-3Zm2.1 1.5a.35 .35 0 1 0 .7 0a.35 .35 0 1 0 -.7 0Zm10.6 0a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0ZM3.9 10.5h16.2a1.4 1.4 0 0 1 0 3H3.9a1.4 1.4 0 0 1 0-3Zm7.4 1.5a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm5.9 0a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0ZM3.9 16.5h16.2a1.4 1.4 0 0 1 0 3H3.9a1.4 1.4 0 0 1 0-3Zm3.3 1.5a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm9.6 0a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Z"
-              />
-            </svg>
-            <svg class="urban-svg-icon menu-icon-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                class="urban-svg-fill"
-                fill-rule="evenodd"
-                d="M5.6 3.4L12 9.8l6.4-6.4 2.2 2.2L14.2 12l6.4 6.4-2.2 2.2L12 14.2l-6.4 6.4-2.2-2.2L9.8 12 3.4 5.6 5.6 3.4Zm1 3.4a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm10.2 0a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm-5.1 5.2a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm-4.9 5.1a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm9.7 0a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Z"
-              />
-            </svg>
+            <span class="burger-box" aria-hidden="true">
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+            </span>
           </button>
         </div>
       </div>
@@ -218,87 +257,108 @@
         <span class="header-scroll-progress-fill" id="header-scroll-progress-fill"></span>
       </div>
     </header>
+    <div id="nav-overlay" class="nav-overlay" aria-hidden="true"></div>
 
     <main id="contenido-principal">
-      <!-- 1. HERO / PORTADA EDITORIAL CLAROSCURO -->
-      <section id="inicio" class="section hero-section">
+      <!-- 1. HERO MINIMALISTA Y DIRECTO -->
+      <section id="inicio" class="section hero-section hero-minimal is-focused">
         <div class="container">
-          <div class="hero-grid">
-            <div class="hero-content">
-              <h1 class="hero-title">
-                <span class="title-gradient">RAFA 930</span>
-              </h1>
-              <p class="hero-subtitle" data-i18n="heroSubtitle">
-                Música urbana, desarrollo web &amp; apps y dirección visual desde Barcelona.
-              </p>
+          <div class="hero-center">
+            <h1 class="hero-title">RAFA 930</h1>
 
-              <!-- Primary Dominant CTA + Secondary Actions -->
-              <div class="hero-cta">
-                <a
-                  href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-spotify"
-                  data-i18n="heroCtaPrimary"
-                >
-                  Escuchar en Spotify
-                </a>
-                <a href="#contacto" class="btn btn-secondary" data-i18n="heroCtaSecondary">
-                  Contratación y Booking
-                </a>
-              </div>
+            <div class="hero-cta">
+              <a href="#biografia" class="btn btn-outline" data-i18n="heroCtaBio">
+                Biografía
+              </a>
+              <a href="#discografia" class="btn btn-primary" data-i18n="heroCtaPrimary">
+                Escuchar Música
+              </a>
+              <a href="#contacto" class="btn btn-outline" data-i18n="heroCtaSecondary">
+                Contacto y Booking
+              </a>
+            </div>
 
-              <!-- Quick Official Social Row with Official Platform Colors -->
-              <div class="social-strip" aria-label="Redes y plataformas oficiales">
-                <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="social-chip social-chip-spotify" aria-label="Spotify">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
-                  <span>Spotify</span>
-                </a>
-                <a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="social-chip social-chip-youtube" aria-label="YouTube">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                  <span>YouTube</span>
-                </a>
-                <a href="https://www.instagram.com/rafa930_oficial" target="_blank" rel="noopener noreferrer" class="social-chip social-chip-instagram" aria-label="Instagram">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                  <span>Instagram</span>
-                </a>
-                <a href="https://www.tiktok.com/@rafa930_oficial" target="_blank" rel="noopener noreferrer" class="social-chip social-chip-tiktok" aria-label="TikTok">
-                  <svg class="tiktok-logo" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-                    <path class="tk-cyan" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z" transform="translate(-0.8 -0.6)"/>
-                    <path class="tk-pink" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z" transform="translate(0.8 0.6)"/>
-                    <path class="tk-white" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z"/>
-                  </svg>
-                  <span>TikTok</span>
-                </a>
-                <a href="https://music.apple.com/es/artist/rafa-930/1724193275" target="_blank" rel="noopener noreferrer" class="social-chip social-chip-apple" aria-label="Apple Music">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.7 12.2a2 2 0 1 1-1.3-1.9V8.4l-4.4 1.1v5.8a2 2 0 1 1-1.3-1.9V8l5.7-1.4a.6.6 0 0 1 .7.6z"/></svg>
-                  <span>Apple Music</span>
-                </a>
-              </div>
+            <div class="social-strip" aria-label="Redes y plataformas oficiales">
+              <a
+                href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip hero-link hero-link--spotify"
+                aria-label="Spotify de RAFA 930"
+              >
+                <span class="hero-link-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
+                </span>
+                <span class="hero-link-label">Spotify</span>
+              </a>
+              <a
+                href="https://www.youtube.com/@rafa_930"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip hero-link hero-link--youtube"
+                aria-label="YouTube de RAFA 930"
+              >
+                <span class="hero-link-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </span>
+                <span class="hero-link-label">YouTube</span>
+              </a>
+              <a
+                href="https://www.instagram.com/rafa930_oficial"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip hero-link hero-link--instagram"
+                aria-label="Instagram de RAFA 930"
+              >
+                <span class="hero-link-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </span>
+                <span class="hero-link-label">Instagram</span>
+              </a>
+              <a
+                href="https://www.tiktok.com/@rafa930_oficial"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip hero-link hero-link--tiktok"
+                aria-label="TikTok de RAFA 930"
+              >
+                <span class="hero-link-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z"/></svg>
+                </span>
+                <span class="hero-link-label">TikTok</span>
+              </a>
+              <a
+                href="https://music.apple.com/es/artist/rafa-930/1724193275"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip hero-link hero-link--apple-music"
+                aria-label="Apple Music de RAFA 930"
+              >
+                <span class="hero-link-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.7 12.2a2 2 0 1 1-1.3-1.9V8.4l-4.4 1.1v5.8a2 2 0 1 1-1.3-1.9V8l5.7-1.4a.6.6 0 0 1 .7.6z"/></svg>
+                </span>
+                <span class="hero-link-label">Apple Music</span>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- 2. BIOGRAFÍA OFICIAL -->
-      <section id="biografia" class="section section-light">
+      <section id="biografia" class="section scroll-focus-section">
         <div class="container">
           <div class="section-header">
             <div>
-              <p class="eyebrow" data-i18n="bioEyebrow">Identidad, Historia & Orígenes</p>
+              <p class="eyebrow" data-i18n="bioEyebrow">Identidad, Historia &amp; Orígenes</p>
               <h2 class="section-title" data-i18n="bioTitle">Biografía Oficial</h2>
             </div>
           </div>
 
-          <div class="bio-editorial-card">
-            <div class="bio-drops" aria-hidden="true">
-              <span class="bio-drop bio-drop-1"></span>
-              <span class="bio-drop bio-drop-2"></span>
-            </div>
+          <div class="bio-editorial-card reveal-item" data-reveal-item>
             <div class="bio-layout">
               <div class="bio-narrative">
                 <p class="story-lead" data-i18n="bioLead">
-                  Rafael Moreno Román, conocido como <strong class="bio-keyword">RAFA 930</strong>, es un artista y compositor nacido en <strong class="bio-keyword">Mataró</strong> y criado en el barrio de <strong class="bio-keyword">La Mina</strong> (Sant Adrià de Besòs, 08930, Barcelona), que transforma experiencias reales en <strong class="bio-keyword">música urbana</strong> directa y honesta.
+                  Rafael Moreno Román, conocido como <strong class="bio-keyword">RAFA 930</strong>, es un artista y compositor nacido en <strong class="bio-keyword">Mataró</strong> y criado en el barrio de <strong class="bio-keyword">La Mina</strong> (<strong class="bio-keyword">Sant Adrià de Besòs</strong>, 08930, <strong class="bio-keyword">Barcelona</strong>), que transforma experiencias reales en <strong class="bio-keyword">música urbana</strong> directa y honesta.
                 </p>
                 <p class="story-body" data-i18n="bioBody1">
                   Con temas como «<strong class="bio-keyword">De Vuelta</strong>», une emoción y verdad bajo su proyecto artístico independiente <strong class="bio-keyword">RAFA 930</strong>, completando su identidad creativa como <strong class="bio-keyword">desarrollador de aplicaciones y webs</strong> y <strong class="bio-keyword">fotógrafo y director visual</strong>.
@@ -306,8 +366,15 @@
               </div>
 
               <div class="story-visuals">
-                <figure class="story-card">
-                  <img src="mi-foto.jpg" alt="Retrato personal de RAFA 930 (Rafael Moreno Román)" width="1080" height="1440" loading="eager" decoding="async" />
+                <figure
+                  class="story-card media-reveal is-blurred"
+                  data-reveal-mode="toggle"
+                  tabindex="0"
+                  role="button"
+                  aria-pressed="false"
+                  aria-label="Retrato personal de RAFA 930. Enfoca, pasa el cursor o toca para revelar la imagen"
+                >
+                  <img src="mi-foto.jpg" alt="Retrato personal de RAFA 930 (Rafael Moreno Román)" width="1080" height="1440" loading="lazy" decoding="async" />
                 </figure>
               </div>
             </div>
@@ -315,86 +382,28 @@
         </div>
       </section>
 
-      <!-- 3. PERFIL MULTIDISCIPLINAR (MÚSICA + DEV + FOTOGRAFÍA) -->
-      <section id="especialidades" class="section section-dark">
-        <div class="container">
-          <div class="section-header">
-            <div>
-              <p class="eyebrow" data-i18n="specEyebrow">Perfil Multidisciplinar</p>
-              <h2 class="section-title" data-i18n="specTitle">Música, Desarrollo & Dirección Visual</h2>
-            </div>
-          </div>
-
-          <div class="specialties-grid">
-            <article class="specialty-card">
-              <div class="specialty-icon" aria-hidden="true">
-                <svg class="urban-svg-icon" width="24" height="24" viewBox="0 0 24 24">
-                  <path
-                    class="urban-svg-fill"
-                    fill-rule="evenodd"
-                    d="M20.8 2.8c0-.85-.75-1.5-1.6-1.35L8.2 3.4c-.75.13-1.3.78-1.3 1.54v9.66a3.9 3.9 0 1 0 2.7 3.7V9.1l8.5-1.5v5a3.9 3.9 0 1 0 2.7 3.7V2.8ZM8 6.4a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm6.8-1a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0ZM7.9 12.4a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0ZM5.1 18.4a.38 .38 0 1 0 .76 0a.38 .38 0 1 0 -.76 0Zm14-7.4a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0Zm-2.6 5.4a.38 .38 0 1 0 .76 0a.38 .38 0 1 0 -.76 0Z"
-                  />
-                </svg>
-              </div>
-              <h3 class="specialty-title" data-i18n="spec1Title">Artista Musical & Compositor</h3>
-              <p class="specialty-desc" data-i18n="spec1Desc">
-                Música urbana, trap romántico y producción independiente con identidad propia desde el estudio hasta el escenario.
-              </p>
-              <span class="specialty-meta" data-i18n="spec1Meta">Música urbana · Trap romántico · Directos</span>
-            </article>
-
-            <article class="specialty-card">
-              <div class="specialty-icon" aria-hidden="true">
-                <svg class="urban-svg-icon" width="24" height="24" viewBox="0 0 24 24">
-                  <path
-                    class="urban-svg-fill"
-                    fill-rule="evenodd"
-                    d="M7.6 5.6L1.8 12l5.8 6.4 2.4-2.2L6.2 12 10 7.8 7.6 5.6Zm8.8 0L14 7.8 17.8 12 14 16.2l2.4 2.2L22.2 12l-5.8-6.4Zm-2.5-1.5l-5.5 15.8 2.8 1 5.5-15.8-2.8-1ZM4.6 12a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm14.1 0a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm-6.9 0a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-1.4 4.2a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0Zm2.7-8.4a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0Z"
-                  />
-                </svg>
-              </div>
-              <h3 class="specialty-title" data-i18n="spec2Title">Desarrollador de Apps y Webs</h3>
-              <p class="specialty-desc" data-i18n="spec2Desc">
-                Creación de experiencias digitales, desarrollo frontend/backend y aplicaciones modernas centradas en velocidad y diseño.
-              </p>
-              <span class="specialty-meta" data-i18n="spec2Meta">Frontend · Backend · Aplicaciones web</span>
-            </article>
-
-            <article class="specialty-card">
-              <div class="specialty-icon" aria-hidden="true">
-                <svg class="urban-svg-icon" width="24" height="24" viewBox="0 0 24 24">
-                  <path
-                    class="urban-svg-fill"
-                    fill-rule="evenodd"
-                    d="M8.6 3.6L6.9 6H4A2.8 2.8 0 0 0 1.2 8.8v9.8A2.8 2.8 0 0 0 4 21.4h16a2.8 2.8 0 0 0 2.8-2.8V8.8A2.8 2.8 0 0 0 20 6h-2.9l-1.7-2.4H8.6ZM12 8.8a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 2.3a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8Zm5.6-2.1a1.05 1.05 0 1 0 2.1 0 1.05 1.05 0 1 0-2.1 0ZM11.7 5.1a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0ZM4.1 10.1a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm.7 7.6a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm13.8.2a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Z"
-                  />
-                </svg>
-              </div>
-              <h3 class="specialty-title" data-i18n="spec3Title">Fotógrafo & Dirección Visual</h3>
-              <p class="specialty-desc" data-i18n="spec3Desc">
-                Fotografía artística, retratos editoriales, estética en claroscuro y edición visual profesional para artistas y marcas.
-              </p>
-              <span class="specialty-meta" data-i18n="spec3Meta">Retrato · Claroscuro · Edición visual</span>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. DISCOGRAFÍA OFICIAL · CUADRÍCULA 2x2 DE VÍDEOS & SPOTIFY OFICIAL -->
-      <section id="discografia" class="section section-light">
+      <!-- 3. DISCOGRAFÍA OFICIAL · LANZAMIENTOS, FILTROS INTERACTIVOS & SPOTIFY -->
+      <section id="discografia" class="section scroll-focus-section">
         <div class="container">
           <div class="section-header">
             <div>
               <p class="eyebrow" data-i18n="discEyebrow">Catálogo Seleccionado</p>
               <h2 class="section-title" data-i18n="discTitle">Discografía Oficial</h2>
             </div>
+
+            <div class="filter-group" role="tablist" aria-label="Filtrar lanzamientos oficiales">
+              <button type="button" class="filter-btn is-active" data-disc-filter="all" role="tab" aria-selected="true" data-i18n="discAll">Todos (4)</button>
+              <button type="button" class="filter-btn" data-disc-filter="video" role="tab" aria-selected="false" data-i18n="discVideo">Videoclips (1)</button>
+              <button type="button" class="filter-btn" data-disc-filter="audio" role="tab" aria-selected="false" data-i18n="discAudio">Singles / Audio (3)</button>
+            </div>
           </div>
 
-          <div class="music-video-grid">
+          <div id="discography-grid" class="music-video-grid">
             <!-- 1. De Vuelta (Videoclip Oficial) -->
-            <article class="video-feature-card">
+            <article class="video-feature-card reveal-item" data-reveal-item data-disc-category="video">
               <div
-                class="video-stage"
+                class="video-stage media-reveal is-blurred"
+                data-reveal-mode="action"
                 id="de-vuelta-video-stage"
                 data-video-id="nOVpU_fKwkc"
                 data-track-title="De Vuelta — RAFA 930"
@@ -407,20 +416,14 @@
                   alt="Miniatura oficial del videoclip De Vuelta de RAFA 930"
                   width="1280"
                   height="720"
-                  loading="eager"
+                  loading="lazy"
                   decoding="async"
                   referrerpolicy="no-referrer"
-                  onerror="this.onerror=null;this.src='./assets/de-vuelta.jpg';"
+                  data-fallback-src="./assets/de-vuelta.jpg"
                 />
                 <div class="video-overlay">
                   <span class="play-ring" aria-hidden="true">
-                    <svg class="urban-svg-icon play-urban-svg" width="24" height="24" viewBox="0 0 24 24">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M7.4 4.2c-.9-.55-2 .1-2 1.15v13.3c0 1.05 1.1 1.7 2 1.15l11.8-6.65c.9-.5.9-1.8 0-2.3L7.4 4.2Zm.7 4.7a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm.2 5.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm4.5-2.8a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Z"
-                      />
-                    </svg>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                   </span>
                   <span class="video-privacy-note" data-i18n="videoPrivacyNote">
                     Haz clic para reproducir (modo privacidad YouTube)
@@ -432,23 +435,18 @@
                   <h3 class="video-title">De Vuelta</h3>
                   <p class="video-sub" data-i18n="track1Sub">Videoclip Oficial</p>
                 </div>
-                <a href="https://youtu.be/nOVpU_fKwkc" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm">
+                <a href="https://youtu.be/nOVpU_fKwkc" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                   <span>YouTube</span>
-                  <svg class="urban-svg-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      class="urban-svg-fill"
-                      fill-rule="evenodd"
-                      d="M6.8 4.2h13v13h-3.6v-6.8l-9.3 9.3-2.6-2.6 9.3-9.3H6.8V4.2Zm8.8 1.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-4.9 6.7a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Z"
-                    />
-                  </svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
               </div>
             </article>
 
             <!-- 2. No Sé Si Estaré Mañana (Audio Oficial) -->
-            <article class="video-feature-card">
+            <article class="video-feature-card reveal-item" data-reveal-item data-disc-category="audio">
               <div
-                class="video-stage"
+                class="video-stage media-reveal is-blurred"
+                data-reveal-mode="action"
                 data-video-id="https://youtu.be/WaV1KeSN5_4?si=SjU4ay7kEXHeITXL"
                 data-track-title="No Sé Si Estaré Mañana — RAFA 930"
                 role="button"
@@ -463,17 +461,11 @@
                   loading="lazy"
                   decoding="async"
                   referrerpolicy="no-referrer"
-                  onerror="this.onerror=null;this.src='./assets/nose-si-estare-manana.jpg';"
+                  data-fallback-src="./assets/nose-si-estare-manana.jpg"
                 />
                 <div class="video-overlay">
                   <span class="play-ring" aria-hidden="true">
-                    <svg class="urban-svg-icon play-urban-svg" width="24" height="24" viewBox="0 0 24 24">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M7.4 4.2c-.9-.55-2 .1-2 1.15v13.3c0 1.05 1.1 1.7 2 1.15l11.8-6.65c.9-.5.9-1.8 0-2.3L7.4 4.2Zm.7 4.7a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm.2 5.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm4.5-2.8a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Z"
-                      />
-                    </svg>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                   </span>
                   <span class="video-privacy-note" data-i18n="videoPrivacyNote">
                     Haz clic para reproducir (modo privacidad YouTube)
@@ -485,23 +477,18 @@
                   <h3 class="video-title">No Sé Si Estaré Mañana</h3>
                   <p class="video-sub" data-i18n="track2Sub">Audio Oficial</p>
                 </div>
-                <a href="https://www.youtube.com/@RAFA_930" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm">
+                <a href="https://youtu.be/WaV1KeSN5_4" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                   <span>YouTube</span>
-                  <svg class="urban-svg-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      class="urban-svg-fill"
-                      fill-rule="evenodd"
-                      d="M6.8 4.2h13v13h-3.6v-6.8l-9.3 9.3-2.6-2.6 9.3-9.3H6.8V4.2Zm8.8 1.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-4.9 6.7a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Z"
-                    />
-                  </svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
               </div>
             </article>
 
             <!-- 3. Tu Aroma (La Vida Es Bella) -->
-            <article class="video-feature-card">
+            <article class="video-feature-card reveal-item" data-reveal-item data-disc-category="audio">
               <div
-                class="video-stage"
+                class="video-stage media-reveal is-blurred"
+                data-reveal-mode="action"
                 data-video-id="https://youtu.be/hlDWuv44yrc?si=P3EbVvH36E3mKnCG"
                 data-track-title="Tu Aroma — RAFA 930"
                 role="button"
@@ -516,17 +503,11 @@
                   loading="lazy"
                   decoding="async"
                   referrerpolicy="no-referrer"
-                  onerror="this.onerror=null;this.src='https://img.youtube.com/vi/hlDWuv44yrc/hqdefault.jpg';"
+                  data-fallback-src="https://img.youtube.com/vi/hlDWuv44yrc/hqdefault.jpg"
                 />
                 <div class="video-overlay">
                   <span class="play-ring" aria-hidden="true">
-                    <svg class="urban-svg-icon play-urban-svg" width="24" height="24" viewBox="0 0 24 24">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M7.4 4.2c-.9-.55-2 .1-2 1.15v13.3c0 1.05 1.1 1.7 2 1.15l11.8-6.65c.9-.5.9-1.8 0-2.3L7.4 4.2Zm.7 4.7a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm.2 5.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm4.5-2.8a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Z"
-                      />
-                    </svg>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                   </span>
                   <span class="video-privacy-note" data-i18n="videoPrivacyNote">
                     Haz clic para reproducir (modo privacidad YouTube)
@@ -538,23 +519,18 @@
                   <h3 class="video-title">Tu Aroma</h3>
                   <p class="video-sub" data-i18n="track3Sub">La Vida Es Bella</p>
                 </div>
-                <a href="https://www.youtube.com/@RAFA_930" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm">
+                <a href="https://youtu.be/hlDWuv44yrc" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                   <span>YouTube</span>
-                  <svg class="urban-svg-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      class="urban-svg-fill"
-                      fill-rule="evenodd"
-                      d="M6.8 4.2h13v13h-3.6v-6.8l-9.3 9.3-2.6-2.6 9.3-9.3H6.8V4.2Zm8.8 1.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-4.9 6.7a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Z"
-                    />
-                  </svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
               </div>
             </article>
 
             <!-- 4. Romeo y Julieta (Audio Oficial) -->
-            <article class="video-feature-card">
+            <article class="video-feature-card reveal-item" data-reveal-item data-disc-category="audio">
               <div
-                class="video-stage"
+                class="video-stage media-reveal is-blurred"
+                data-reveal-mode="action"
                 data-video-id="https://youtu.be/9FYW3Fm87bE?si=_V-5k0aZrHpWvYuE"
                 data-track-title="Romeo y Julieta — RAFA 930"
                 role="button"
@@ -569,17 +545,11 @@
                   loading="lazy"
                   decoding="async"
                   referrerpolicy="no-referrer"
-                  onerror="this.onerror=null;this.src='./assets/romeo-y-julieta.jpg';"
+                  data-fallback-src="./assets/romeo-y-julieta.jpg"
                 />
                 <div class="video-overlay">
                   <span class="play-ring" aria-hidden="true">
-                    <svg class="urban-svg-icon play-urban-svg" width="24" height="24" viewBox="0 0 24 24">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M7.4 4.2c-.9-.55-2 .1-2 1.15v13.3c0 1.05 1.1 1.7 2 1.15l11.8-6.65c.9-.5.9-1.8 0-2.3L7.4 4.2Zm.7 4.7a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm.2 5.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm4.5-2.8a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Z"
-                      />
-                    </svg>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                   </span>
                   <span class="video-privacy-note" data-i18n="videoPrivacyNote">
                     Haz clic para reproducir (modo privacidad YouTube)
@@ -591,30 +561,21 @@
                   <h3 class="video-title">Romeo y Julieta</h3>
                   <p class="video-sub" data-i18n="track4Sub">Audio Oficial</p>
                 </div>
-                <a href="https://www.youtube.com/@RAFA_930" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm">
+                <a href="https://youtu.be/9FYW3Fm87bE" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                   <span>YouTube</span>
-                  <svg class="urban-svg-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      class="urban-svg-fill"
-                      fill-rule="evenodd"
-                      d="M6.8 4.2h13v13h-3.6v-6.8l-9.3 9.3-2.6-2.6 9.3-9.3H6.8V4.2Zm8.8 1.9a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-4.9 6.7a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Z"
-                    />
-                  </svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
               </div>
             </article>
           </div>
 
-          <!-- Interactive Official Spotify Player Card -->
-          <div id="spotify-player-card" class="spotify-player-card">
+          <!-- Reproductor Oficial Spotify -->
+          <div id="spotify-player-card" class="spotify-player-card reveal-item" data-reveal-item>
             <div class="spotify-card-bar">
               <div class="spotify-card-brand">
                 <span class="spotify-card-icon" aria-hidden="true">
-                  <svg class="urban-svg-icon" width="22" height="22" viewBox="0 0 24 24">
-                    <path
-                      class="urban-svg-fill"
-                      d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"
-                    />
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/>
                   </svg>
                 </span>
                 <p class="spotify-card-label" data-i18n="spotifyCardMeta">RAFA 930 · Reproductor oficial</p>
@@ -624,17 +585,17 @@
                 <button
                   type="button"
                   id="spotify-open-btn"
-                  class="btn btn-spotify spotify-open-btn"
+                  class="btn btn-primary btn-sm spotify-open-btn"
                   aria-expanded="false"
                   aria-controls="spotify-embed-panel"
                   data-i18n="spotifyCardBtn"
                 >
-                  🎧 Escuchar los temas en Spotify
+                  Escuchar en Spotify
                 </button>
                 <button
                   type="button"
                   id="spotify-close-btn"
-                  class="btn btn-ghost spotify-close-btn"
+                  class="btn btn-outline btn-sm spotify-close-btn"
                   hidden
                   data-i18n="spotifyCardClose"
                 >
@@ -650,8 +611,8 @@
         </div>
       </section>
 
-      <!-- 5. GALERÍA DE COLABORADORES -->
-      <section id="galeria" class="section section-dark">
+      <!-- 5. GALERÍA DE COLABORADORES (FILTROS DINÁMICOS · INSTAGRAM) -->
+      <section id="galeria" class="section scroll-focus-section">
         <div class="container">
           <div class="section-header">
             <div>
@@ -672,14 +633,15 @@
       </section>
 
       <!-- 6. BOOKING & CONTACTO FUNCIONAL -->
-      <section id="contacto" class="section section-light">
+      <section id="contacto" class="section scroll-focus-section">
         <div class="container contact-layout">
-          <div class="contact-info">
-            <p class="eyebrow" data-i18n="contactEyebrow">Booking & Management</p>
+          <div class="contact-info reveal-item" data-reveal-item>
+            <p class="eyebrow" data-i18n="contactEyebrow">Booking &amp; Management</p>
             <h2 class="section-title" data-i18n="contactTitle">Contacto Directo</h2>
             <p class="contact-lead" data-i18n="contactLead">
               Para contratación de conciertos, festivales, colaboraciones musicales o proyectos creativos. Respuesta directa en menos de 24 horas.
             </p>
+
 
             <dl class="contact-details">
               <div class="detail-row">
@@ -693,19 +655,12 @@
                     aria-label="Copiar correo oficial rafa.930music@gmail.com"
                     title="Copiar correo"
                   >
-                    <svg class="urban-svg-icon copy-icon-default" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M9.5 7.2h9.8A2.2 2.2 0 0 1 21.5 9.4v10.4a2.2 2.2 0 0 1-2.2 2.2H9.5a2.2 2.2 0 0 1-2.2-2.2V9.4a2.2 2.2 0 0 1 2.2-2.2Zm-5-4.7h9.8a2.2 2.2 0 0 1 2.2 2.2v1.1H9.5A3.6 3.6 0 0 0 5.9 9.4v7.9H4.5a2.2 2.2 0 0 1-2.2-2.2V4.7a2.2 2.2 0 0 1 2.2-2.2Zm6.4 9.7v1.8h7v-1.8h-7Zm0 4.2v1.8h5.2v-1.8h-5.2ZM4 5.5a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm14.2 4.6a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm.1 9.5a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm-8.5.3a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Z"
-                      />
+                    <svg class="copy-icon-default" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                     </svg>
-                    <svg class="urban-svg-icon copy-icon-done" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-                      <path
-                        class="urban-svg-fill"
-                        fill-rule="evenodd"
-                        d="M9.5 19.2L3.2 12.9l2.7-2.7 3.6 3.6 8.6-8.6 2.7 2.7-11.3 11.3Zm-3.6-6.2a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm3.4 3.4a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm7.7-7.7a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Z"
-                      />
+                    <svg class="copy-icon-done" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
                     </svg>
                   </button>
                   <span id="copy-email-status" class="copy-email-status" role="status" aria-live="polite"></span>
@@ -717,19 +672,78 @@
                   <a href="https://wa.me/34671591814" target="_blank" rel="noopener noreferrer">+34 671 59 18 14</a>
                 </dd>
               </div>
-              <div class="detail-row">
-                <dt data-i18n="contactLocationLabel">Ubicación</dt>
-                <dd>La Mina · Sant Adrià de Besòs (08930, Barcelona)</dd>
-              </div>
-              <div class="detail-row">
-                <dt data-i18n="contactResponseLabel">Disponibilidad</dt>
-                <dd data-i18n="contactResponseVal">Directos · Estudio · Prensa (&lt; 24h)</dd>
+              <div class="detail-row detail-row--socials">
+                <dt data-i18n="contactSocialsLabel">Redes y plataformas</dt>
+                <dd class="contact-socials-dd">
+                  <div class="social-strip contact-social-strip" aria-label="Redes sociales y plataformas oficiales de RAFA 930">
+                    <a
+                      href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-chip hero-link hero-link--spotify"
+                      aria-label="Spotify de RAFA 930"
+                    >
+                      <span class="hero-link-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
+                      </span>
+                      <span class="hero-link-label">Spotify</span>
+                    </a>
+                    <a
+                      href="https://www.youtube.com/@rafa_930"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-chip hero-link hero-link--youtube"
+                      aria-label="YouTube de RAFA 930"
+                    >
+                      <span class="hero-link-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                      </span>
+                      <span class="hero-link-label">YouTube</span>
+                    </a>
+                    <a
+                      href="https://www.instagram.com/rafa930_oficial"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-chip hero-link hero-link--instagram"
+                      aria-label="Instagram de RAFA 930"
+                    >
+                      <span class="hero-link-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                      </span>
+                      <span class="hero-link-label">Instagram</span>
+                    </a>
+                    <a
+                      href="https://www.tiktok.com/@rafa930_oficial"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-chip hero-link hero-link--tiktok"
+                      aria-label="TikTok de RAFA 930"
+                    >
+                      <span class="hero-link-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z"/></svg>
+                      </span>
+                      <span class="hero-link-label">TikTok</span>
+                    </a>
+                    <a
+                      href="https://music.apple.com/es/artist/rafa-930/1724193275"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-chip hero-link hero-link--apple-music"
+                      aria-label="Apple Music de RAFA 930"
+                    >
+                      <span class="hero-link-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.7 12.2a2 2 0 1 1-1.3-1.9V8.4l-4.4 1.1v5.8a2 2 0 1 1-1.3-1.9V8l5.7-1.4a.6.6 0 0 1 .7.6z"/></svg>
+                      </span>
+                      <span class="hero-link-label">Apple Music</span>
+                    </a>
+                  </div>
+                </dd>
               </div>
             </dl>
           </div>
 
-          <!-- Functional Contact Form with Vanilla JS Validation -->
-          <div class="contact-form-wrap">
+          <!-- Formulario de Contacto con Validación Vanilla JS -->
+          <div class="contact-form-wrap reveal-item" data-reveal-item>
             <form id="contact-form" class="contact-form" novalidate>
               <!-- Anti-bot honeypot field -->
               <div class="honeypot-field" aria-hidden="true">
@@ -821,7 +835,6 @@
               </div>
               <span class="field-error" id="err-privacy" aria-live="polite"></span>
 
-
               <div class="form-submit-row">
                 <button type="submit" id="submit-btn" class="btn btn-primary" data-i18n="btnSubmit">
                   Enviar solicitud
@@ -852,83 +865,50 @@
       </section>
     </main>
 
-    <!-- Structured 4-Column Corporate Footer (Dual Chiaroscuro Contrast) -->
+    <!-- Footer Corporativo 4 Columnas -->
     <footer class="site-footer" role="contentinfo">
       <div class="footer-upper">
         <div class="container">
           <div class="footer-grid">
-            <!-- Column 1: Brand & Multidisciplinary Identity -->
             <div class="footer-col footer-col-brand">
               <a href="#inicio" class="footer-brand-row" aria-label="RAFA 930 — Inicio">
-                <img src="logo.png" alt="Logotipo oficial de RAFA 930" class="footer-logo-img unified-logo-img" width="36" height="36" loading="eager" decoding="async" />
+                <img src="logo.png" alt="Logotipo oficial de RAFA 930" class="footer-logo-img" width="36" height="36" loading="lazy" decoding="async" />
+                <span class="brand-wordmark">RAFA 930</span>
               </a>
               <p class="footer-brand-desc" data-i18n="footerBrandDesc">
                 Música urbana, desarrollo de aplicaciones y webs modernas, y fotografía artística con dirección visual en claroscuro desde Barcelona.
               </p>
             </div>
 
-            <!-- Column 2: Sections Navigation -->
             <div class="footer-col">
               <h3 class="footer-heading" data-i18n="footerNavTitle">Secciones</h3>
               <ul class="footer-nav-list">
                 <li><a href="#inicio" class="footer-nav-link" data-i18n="navHome">Inicio</a></li>
                 <li><a href="#biografia" class="footer-nav-link" data-i18n="navBio">Biografía</a></li>
-                <li><a href="#especialidades" class="footer-nav-link" data-i18n="navSpecialties">Especialidades</a></li>
-                <li><a href="#discografia" class="footer-nav-link" data-i18n="navDiscography">Música</a></li>
+                <li><a href="#discografia" class="footer-nav-link" data-i18n="navDiscography">Discografía</a></li>
                 <li><a href="#galeria" class="footer-nav-link" data-i18n="navGallery">Galería</a></li>
                 <li><a href="#contacto" class="footer-nav-link" data-i18n="navContact">Contacto</a></li>
               </ul>
             </div>
 
-            <!-- Column 3: Official Streaming & Social Platforms -->
             <div class="footer-col">
               <h3 class="footer-heading" data-i18n="footerPlatformsTitle">Plataformas</h3>
               <ul class="footer-platforms-list" aria-label="Plataformas oficiales">
-                <li>
-                  <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="footer-platform-pill is-spotify">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
-                    <span>Spotify</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="footer-platform-pill is-youtube">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                    <span>YouTube</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://www.instagram.com/rafa930_oficial" target="_blank" rel="noopener noreferrer" class="footer-platform-pill is-instagram">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    <span>Instagram</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://www.tiktok.com/@rafa930_oficial" target="_blank" rel="noopener noreferrer" class="footer-platform-pill is-tiktok footer-tiktok-link">
-                    <svg class="tiktok-logo" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                      <path class="tk-cyan" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z" transform="translate(-0.8 -0.6)"/>
-                      <path class="tk-pink" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z" transform="translate(0.8 0.6)"/>
-                      <path class="tk-white" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z"/>
-                    </svg>
-                    <span>TikTok</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://music.apple.com/es/artist/rafa-930/1724193275" target="_blank" rel="noopener noreferrer" class="footer-platform-pill is-apple">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.7 12.2a2 2 0 1 1-1.3-1.9V8.4l-4.4 1.1v5.8a2 2 0 1 1-1.3-1.9V8l5.7-1.4a.6.6 0 0 1 .7.6z"/></svg>
-                    <span>Apple Music</span>
-                  </a>
-                </li>
+                <li><a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Spotify</a></li>
+                <li><a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="footer-nav-link">YouTube</a></li>
+                <li><a href="https://www.instagram.com/rafa930_oficial" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Instagram</a></li>
+                <li><a href="https://www.tiktok.com/@rafa930_oficial" target="_blank" rel="noopener noreferrer" class="footer-nav-link">TikTok</a></li>
+                <li><a href="https://music.apple.com/es/artist/rafa-930/1724193275" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Apple Music</a></li>
               </ul>
             </div>
 
-            <!-- Column 4: Legal & RGPD / Cookies -->
             <div class="footer-col">
               <h3 class="footer-heading" data-i18n="footerLegalTitle">Legal</h3>
               <ul class="footer-legal-list">
                 <li><a href="./legal.html#aviso-legal" class="footer-legal-btn" data-i18n="footerNotice">Aviso Legal</a></li>
                 <li><a href="./legal.html#privacidad" class="footer-legal-btn" data-i18n="footerPrivacy">Política de Privacidad</a></li>
                 <li><a href="./legal.html#cookies" class="footer-legal-btn" data-i18n="footerCookies">Política de Cookies</a></li>
-                <li><button type="button" id="open-cookie-prefs-btn" class="footer-legal-btn footer-cookie-trigger" data-i18n="footerCookiePrefs">Configurar Cookies</button></li>
+                <li><button type="button" id="open-cookie-prefs-btn" class="footer-legal-btn footer-cookie-trigger" data-i18n="footerCookiePrefs">Gestionar cookies</button></li>
               </ul>
             </div>
           </div>
@@ -944,80 +924,141 @@
       </div>
     </footer>
 
-    <!-- Floating GDPR / LSSI-CE Cookie Consent Banner (Executive Balanced Buttons) -->
+    <!-- Navegación Inferior Fija para Móvil (Estilo App, accesible y responsive) -->
+    <nav id="mobile-bottom-nav" class="mobile-bottom-nav" role="navigation" aria-label="Navegación rápida inferior">
+      <ul class="bottom-nav-list">
+        <li class="bottom-nav-item">
+          <a href="#inicio" class="bottom-nav-link is-active" aria-current="page">
+            <svg class="bottom-nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            <span class="bottom-nav-label" data-i18n="navHome">Inicio</span>
+          </a>
+        </li>
+        <li class="bottom-nav-item">
+          <a href="#biografia" class="bottom-nav-link">
+            <svg class="bottom-nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span class="bottom-nav-label" data-i18n="navBio">Biografía</span>
+          </a>
+        </li>
+        <li class="bottom-nav-item">
+          <a href="#discografia" class="bottom-nav-link">
+            <svg class="bottom-nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+            </svg>
+            <span class="bottom-nav-label" data-i18n="navDiscography">Discografía</span>
+          </a>
+        </li>
+        <li class="bottom-nav-item">
+          <a href="#galeria" class="bottom-nav-link">
+            <svg class="bottom-nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+            <span class="bottom-nav-label" data-i18n="navGallery">Galería</span>
+          </a>
+        </li>
+        <li class="bottom-nav-item">
+          <a href="#contacto" class="bottom-nav-link">
+            <svg class="bottom-nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span class="bottom-nav-label" data-i18n="navContact">Contacto</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Banner Flotante de Consentimiento RGPD / LSSI-CE (Igualdad visual sin patrones oscuros) -->
     <aside id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Preferencias de cookies" hidden>
       <div class="cookie-banner-content">
-        <p class="cookie-banner-title" data-i18n="cookieBannerTitle">Uso de cookies</p>
+        <p class="cookie-banner-title" data-i18n="cookieBannerTitle">Uso de cookies y privacidad (RGPD / LSSI-CE)</p>
         <p class="cookie-banner-text" data-i18n="cookieBannerText">
-          Utilizamos almacenamiento técnico necesario para el funcionamiento básico y, si nos das permiso, el reproductor de YouTube con privacidad mejorada.
+          Utilizamos almacenamiento técnico necesario para el funcionamiento básico y, solo con tu consentimiento expreso, categorías opcionales de analítica y reproductores externos (Spotify y YouTube).
         </p>
         <a href="./legal.html#cookies" class="cookie-policy-inline-link" data-i18n="cookieReadPolicy">
           Ver Política de Cookies
         </a>
       </div>
       <div class="cookie-banner-actions">
-        <button type="button" id="cookie-accept-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieAccept">
+        <button type="button" id="cookie-accept-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieAccept">
           Aceptar todas
         </button>
-        <button type="button" id="cookie-reject-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieReject">
-          Rechazar
+        <button type="button" id="cookie-reject-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieReject">
+          Rechazar opcionales
         </button>
-        <button type="button" id="cookie-prefs-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieConfigure">
-          Configurar
+        <button type="button" id="cookie-prefs-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieConfigure">
+          Configurar cookies
         </button>
       </div>
     </aside>
 
-    <!-- Discreet Floating Cookie Trigger (Bottom-Left) -->
+    <!-- Disparador Discreto de Cookies -->
     <button
       type="button"
       id="floating-cookie-btn"
       class="floating-cookie-btn"
-      aria-label="Configurar cookies"
-      title="Configurar cookies"
+      aria-label="Gestionar cookies"
+      title="Gestionar cookies"
     >
-      <svg class="cookie-urban-svg" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-        <defs>
-          <linearGradient id="cookie-brand-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#2563eb" />
-            <stop offset="100%" stop-color="#7c3aed" />
-          </linearGradient>
-          <mask id="cookie-urban-mask">
-            <path
-              fill="#ffffff"
-              d="M12 2.5A3.6 3.6 0 0 0 16 7.6A3.8 3.8 0 0 0 21.5 11.6A9.5 9.5 0 1 1 12 2.5Z"
-            />
-            <circle cx="8" cy="7.6" r="1.45" fill="#000000" />
-            <circle cx="6.4" cy="13.2" r="1.25" fill="#000000" />
-            <circle cx="11.6" cy="11.8" r="1.55" fill="#000000" />
-            <circle cx="9.8" cy="17.1" r="1.35" fill="#000000" />
-            <circle cx="16.2" cy="15.4" r="1.4" fill="#000000" />
-            <g fill="#000000" opacity="0.65">
-              <circle cx="10.8" cy="5.6" r="0.32" />
-              <circle cx="5.2" cy="10.2" r="0.28" />
-              <circle cx="13.9" cy="9.2" r="0.34" />
-              <circle cx="8.4" cy="11.1" r="0.26" />
-              <circle cx="14.6" cy="12.6" r="0.3" />
-              <circle cx="6.8" cy="16.1" r="0.3" />
-              <circle cx="13.2" cy="16.4" r="0.32" />
-              <circle cx="18.6" cy="13.7" r="0.28" />
-              <circle cx="12.8" cy="19.1" r="0.28" />
-              <circle cx="15.4" cy="18.2" r="0.25" />
-            </g>
-          </mask>
-        </defs>
-        <rect class="cookie-urban-path" x="0" y="0" width="24" height="24" mask="url(#cookie-urban-mask)" />
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" />
+        <path d="M8.5 8.5v.01" />
+        <path d="M16 15.5v.01" />
+        <path d="M12 12v.01" />
+        <path d="M11 17v.01" />
+        <path d="M7 14v.01" />
       </svg>
+      <span class="floating-cookie-text" data-i18n="floatingCookieLabel">Gestionar cookies</span>
     </button>
 
-    <!-- Discreet Floating Action Buttons (Quick Access + Scroll To Top) -->
+    <!-- Controles Flotantes (Glassmorphism Ligero + Colores de Marca por Plataforma) -->
     <div id="floating-actions" class="floating-actions" aria-label="Accesos rápidos flotantes">
-      <div id="fab-menu" class="fab-menu" role="menu" aria-label="Enlaces rápidos" hidden>
-        <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="fab-menu-item is-spotify" role="menuitem">Spotify</a>
-        <a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="fab-menu-item is-youtube" role="menuitem">YouTube</a>
-        <a href="https://www.instagram.com/rafa930_oficial" target="_blank" rel="noopener noreferrer" class="fab-menu-item is-instagram" role="menuitem">Instagram</a>
-        <a href="https://wa.me/34671591814" target="_blank" rel="noopener noreferrer" class="fab-menu-item is-whatsapp" role="menuitem">WhatsApp</a>
-        <a href="#contacto" class="fab-menu-item is-contact" role="menuitem" data-i18n="fabContact">Contacto</a>
+      <div id="fab-menu" class="fab-menu music-menu" role="menu" aria-label="Plataformas musicales y contacto" hidden>
+        <a href="https://open.spotify.com/artist/2YyY3BFuxnqeYXlupNRcng" target="_blank" rel="noopener noreferrer" class="social-chip hero-link hero-link--spotify fab-menu-item" role="menuitem" aria-label="Spotify de RAFA 930">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.309c-.218.358-.684.471-1.042.253-2.855-1.745-6.449-2.14-10.684-1.173-.41.094-.82-.162-.914-.572-.094-.41.162-.82.572-.914 4.636-1.059 8.608-.616 11.815 1.364.358.218.471.684.253 1.042zm1.468-3.264c-.274.446-.86.588-1.306.314-3.269-2.009-8.252-2.592-12.119-1.417-.5.152-1.033-.133-1.185-.633-.152-.5.133-1.033.633-1.185 4.417-1.341 9.914-.689 13.663 1.615.446.274.588.86.314 1.306zm.126-3.399C15.18 8.36 8.71 8.146 4.969 9.282c-.602.183-1.242-.166-1.425-.768-.183-.602.166-1.242.768-1.425 4.316-1.31 11.458-1.063 15.98 1.621.541.321.718 1.022.397 1.563-.321.541-1.022.718-1.563.397z"/></svg>
+          </span>
+          <span class="hero-link-label">Spotify</span>
+        </a>
+        <a href="https://www.youtube.com/@rafa_930" target="_blank" rel="noopener noreferrer" class="social-chip hero-link hero-link--youtube fab-menu-item" role="menuitem" aria-label="YouTube de RAFA 930">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </span>
+          <span class="hero-link-label">YouTube</span>
+        </a>
+        <a href="https://www.instagram.com/rafa930_oficial" target="_blank" rel="noopener noreferrer" class="social-chip hero-link hero-link--instagram fab-menu-item" role="menuitem" aria-label="Instagram de RAFA 930">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </span>
+          <span class="hero-link-label">Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@rafa930_oficial" target="_blank" rel="noopener noreferrer" class="social-chip hero-link hero-link--tiktok fab-menu-item" role="menuitem" aria-label="TikTok de RAFA 930">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.23 8.23 0 0 0 4.76 1.51V6.87a4.82 4.82 0 0 1-1-.18z"/></svg>
+          </span>
+          <span class="hero-link-label">TikTok</span>
+        </a>
+        <a href="https://music.apple.com/es/artist/rafa-930/1724193275" target="_blank" rel="noopener noreferrer" class="social-chip hero-link hero-link--apple-music fab-menu-item" role="menuitem" aria-label="Apple Music de RAFA 930">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.7 12.2a2 2 0 1 1-1.3-1.9V8.4l-4.4 1.1v5.8a2 2 0 1 1-1.3-1.9V8l5.7-1.4a.6.6 0 0 1 .7.6z"/></svg>
+          </span>
+          <span class="hero-link-label">Apple Music</span>
+        </a>
+        <a href="#contacto" class="social-chip hero-link hero-link--contact fab-menu-item" role="menuitem" aria-label="Ir a la sección de contacto">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </span>
+          <span class="hero-link-label" data-i18n="fabContact">Contacto</span>
+        </a>
       </div>
 
       <button
@@ -1027,89 +1068,94 @@
         aria-label="Volver arriba"
         title="Volver arriba"
       >
-        <svg class="urban-svg-icon fab-top-svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            class="urban-svg-fill"
-            fill-rule="evenodd"
-            d="M12 3.4L3.5 11.9l2.7 2.7 3.9-3.9v9.9h3.8v-9.9l3.9 3.9 2.7-2.7L12 3.4Zm-.3 4.3a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0ZM6.9 10.9a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm9.7 0a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm-4.9 5.5a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Z"
-          />
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 15l-6-6-6 6" />
         </svg>
       </button>
 
       <button
         type="button"
         id="fab-quick-toggle"
-        class="fab-btn fab-btn-brand"
+        class="fab-btn fab-btn-brand music-fab"
         aria-expanded="false"
         aria-controls="fab-menu"
         aria-label="Abrir accesos rápidos de música y contacto"
         title="Música y Contacto"
       >
-        <svg class="urban-svg-icon fab-music-svg" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            class="urban-svg-fill"
-            fill-rule="evenodd"
-            d="M20.8 2.8c0-.85-.75-1.5-1.6-1.35L8.2 3.4c-.75.13-1.3.78-1.3 1.54v9.66a3.9 3.9 0 1 0 2.7 3.7V9.1l8.5-1.5v5a3.9 3.9 0 1 0 2.7 3.7V2.8ZM8 6.4a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm6.8-1a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0ZM7.9 12.4a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0ZM5.1 18.4a.38 .38 0 1 0 .76 0a.38 .38 0 1 0 -.76 0Zm14-7.4a.3 .3 0 1 0 .6 0a.3 .3 0 1 0 -.6 0Zm-2.6 5.4a.38 .38 0 1 0 .76 0a.38 .38 0 1 0 -.76 0Z"
-          />
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
         </svg>
       </button>
     </div>
 
-    <!-- Accessible Cookie Preferences Modal -->
+    <!-- Modal Preferencias de Cookies (RGPD · LSSI-CE) -->
     <dialog id="cookie-prefs-dialog" class="modal-dialog" aria-labelledby="cookie-prefs-title">
       <div class="modal-card cookie-prefs-card">
         <button type="button" id="cookie-prefs-close" class="modal-close" aria-label="Cerrar configuración de cookies">
-          <svg class="urban-svg-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              class="urban-svg-fill"
-              fill-rule="evenodd"
-              d="M5.6 3.4L12 9.8l6.4-6.4 2.2 2.2L14.2 12l6.4 6.4-2.2 2.2L12 14.2l-6.4 6.4-2.2-2.2L9.8 12 3.4 5.6 5.6 3.4Zm1 3.4a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Zm10.2 0a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm-5.1 5.2a.36 .36 0 1 0 .72 0a.36 .36 0 1 0 -.72 0Zm-4.9 5.1a.32 .32 0 1 0 .64 0a.32 .32 0 1 0 -.64 0Zm9.7 0a.34 .34 0 1 0 .68 0a.34 .34 0 1 0 -.68 0Z"
-            />
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
           </svg>
         </button>
         <span class="eyebrow" data-i18n="cookiePrefsEyebrow">RGPD · LSSI-CE</span>
         <h2 id="cookie-prefs-title" data-i18n="cookiePrefsTitle">Configuración de Cookies</h2>
         <p class="legal-intro" data-i18n="cookiePrefsIntro">
-          Elige qué categorías autorizas en rafa930.com. Solo empleamos almacenamiento técnico esencial y reproducción externa de YouTube bajo privacidad mejorada.
+          Elige qué categorías autorizas en rafa930.com. Puedes modificar o revocar tu consentimiento en cualquier momento desde el pie de página.
         </p>
+        <p id="cookie-media-prompt" class="cookie-media-prompt" role="status" hidden></p>
 
         <div class="cookie-options-list">
           <div class="cookie-option-row">
             <div class="cookie-option-info">
-              <strong data-i18n="cookieCatTechTitle">1. Técnicas necesarias</strong>
+              <strong data-i18n="cookieCatTechTitle">1. Cookies técnicas necesarias</strong>
               <p data-i18n="cookieCatTechDesc">
                 Almacena tu elección de cookies e idioma técnico para garantizar el funcionamiento básico.
               </p>
             </div>
             <label class="switch-control is-locked">
-              <input type="checkbox" checked disabled aria-label="Cookies técnicas siempre activas" />
+              <input type="checkbox" checked disabled aria-label="Cookies técnicas necesarias siempre activas" />
               <span class="switch-badge" data-i18n="cookieAlwaysOn">Siempre activas</span>
             </label>
           </div>
 
           <div class="cookie-option-row">
             <div class="cookie-option-info">
-              <strong data-i18n="cookieCatMediaTitle">2. Reproductor YouTube (privacidad mejorada)</strong>
-              <p data-i18n="cookieCatMediaDesc">
-                Carga los videoclips mediante youtube-nocookie.com al hacer clic para reproducirlos.
+              <strong data-i18n="cookieCatAnalyticsTitle">2. Analíticas</strong>
+              <p data-i18n="cookieCatAnalyticsDesc">
+                Medición estadística anónima y agregada sobre rendimiento y uso de secciones del sitio.
               </p>
             </div>
             <label class="switch-control">
-              <input type="checkbox" id="pref-media-toggle" />
+              <input type="checkbox" id="pref-analytics-toggle" aria-label="Activar o desactivar cookies analíticas" />
+              <span class="switch-slider" aria-hidden="true"></span>
+            </label>
+          </div>
+
+          <div class="cookie-option-row">
+            <div class="cookie-option-info">
+              <strong data-i18n="cookieCatMediaTitle">3. Multimedia externa (Spotify y YouTube)</strong>
+              <p data-i18n="cookieCatMediaDesc">
+                Carga los videoclips mediante youtube-nocookie.com y el reproductor de Spotify solo cuando interactúas con ellos.
+              </p>
+            </div>
+            <label class="switch-control">
+              <input type="checkbox" id="pref-media-toggle" aria-label="Activar o desactivar reproductores externos de Spotify y YouTube" />
               <span class="switch-slider" aria-hidden="true"></span>
             </label>
           </div>
         </div>
 
         <div class="cookie-prefs-actions">
-          <button type="button" id="prefs-reject-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieReject">Rechazar</button>
-          <button type="button" id="prefs-save-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieSavePrefs">Guardar</button>
-          <button type="button" id="prefs-accept-all-btn" class="btn btn-secondary btn-sm cookie-equal-btn" data-i18n="cookieAccept">Aceptar todas</button>
+          <button type="button" id="prefs-reject-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieReject">Rechazar opcionales</button>
+          <button type="button" id="prefs-save-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieSavePrefs">Guardar</button>
+          <button type="button" id="prefs-accept-all-btn" class="btn btn-sm cookie-equal-btn" data-i18n="cookieAccept">Aceptar todas</button>
         </div>
       </div>
     </dialog>
 
-    <!-- Invisible Background Audio Track -->
+    <!-- Audio de Fondo Opcional al Interactuar -->
     <audio id="bg-music" src="De Vuelta.mp3" preload="auto" loop hidden aria-hidden="true"></audio>
 
     <!-- Pure ES6+ Vanilla JavaScript -->

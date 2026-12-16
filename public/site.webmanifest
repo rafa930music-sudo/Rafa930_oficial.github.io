@@ -1,0 +1,12 @@
+{
+  "name": "RAFA 930",
+  "short_name": "RAFA930",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080412",
+  "theme_color": "#080412",
+  "icons": [
+    { "src": "/logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
